@@ -43,6 +43,7 @@ $R_t = \frac{P_t-P_{t-1}}{P_{t-1}}$
 $R_t \sim N(\mu,\sigma)$
 ## Stock prices were updated using:
 $P_{t+1}=P_t(1+R_t)$
+
 5. Risk Analysis
 ## Evaluated the simulation ending stock prices using:
 - **Expected Ending Price**: Average of all simulated final stock prices.
