@@ -17,18 +17,18 @@
 - yfinance - Historical stock market data retrieval
 ## Methodology
 1. Historical Data Collection
-### Retrieved one year of historical Tesla (TSLA) stock price data using the yfinance library.
+#### Retrieved one year of historical Tesla (TSLA) stock price data using the yfinance library.
 2. Daily Return Calculation
-### Calculated daily percentage returns using:
+#### Calculated daily percentage returns using:
 $R_t = \frac{P_t-P_{t-1}}{P_{t-1}}$
-### Where:
+#### Where:
 - $P_t$ = Current day's closing price
 - $P_{t-1}$ = Previous day's closing price
 3. Statistical Parameter Estimation
-### Calculated the historical mean daily return and standard deviation to estimate the expected return and daily volatility
+#### Calculated the historical mean daily return and standard deviation to estimate the expected return and daily volatility
 4. Monte Carlo Simulation
-### Generated 10,000 independent stock price paths over 252 trading days.
-#### Simulation parameters:
+#### Generated 10,000 independent stock price paths over 252 trading days.
+## Simulation parameters:
 
 | Parameter | Value |
 | :--- | :--- |
@@ -50,17 +50,17 @@ $P_{t+1}=P_t(1+R_t)$
 - **Probability of Loss**: Percentage of simulations ending below the initial $100 investment.
 - **5th Percentile Value at Risk (VaR)**: The 5th percentile simulated ending price, representing a downside threshold.
 ## Results & Visualization
-### The simulation produces a visualization of 100 simulated stock price paths selected from the 10,000 generated paths. 
-### It also calculates the distribution of ending stock prices and provides statistical measures to evaluate potential downside risk.
+#### The simulation produces a visualization of 100 simulated stock price paths selected from the 10,000 generated paths. 
+#### It also calculates the distribution of ending stock prices and provides statistical measures to evaluate potential downside risk.
 ## How to Run
 1. Clone this repository:
-   ### git clone https://github.com/JBaez-10/Monte-Carlo-Risk-Simulation.git
+   #### git clone https://github.com/JBaez-10/Monte-Carlo-Risk-Simulation.git
 2. Navigate to the project directory:
-   ### cd Monte-Carlo-Risk-Simulation
+   #### cd Monte-Carlo-Risk-Simulation
 3. Install required libraries:
-   ### pip install numpy pandas matplotlib yfinance
+   #### pip install numpy pandas matplotlib yfinance
 4. Open the Jupyter Notebook:
-   ### jupyter notebook MC_Risk_Sim.ipynb
+   #### jupyter notebook MC_Risk_Sim.ipynb
 5. Run the notebook cells to execute the simulation
 
 ## Project Skills Demonstrated
