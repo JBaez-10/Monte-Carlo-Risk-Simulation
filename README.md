@@ -29,14 +29,9 @@ $R_t = \frac{P_t-P_{t-1}}{P_{t-1}}$
 4. Monte Carlo Simulation
 ### Generated 10,000 independent stock price paths over 252 trading days.
 #### Simulation parameters:
-\begin{table}[ht]
-    \centering
-    \label{tab:two_col}
-    \begin{tabular}{|l|l|}
-        \hline
-        \textbf{Parameter} & \textbf{Value} \\ \hline
-        Row 1, Stock Ticker     & Row 1, TSLA     \\ \hline
-        Row 2, Initial Stock Price     & Row 2, $100     \\ \hline
-    \end{tabular}
-\end{table}
+
+| Column 1 | Column 2 |
+| :--- | :--- |
+| Row 1, Stock Ticker | Row 1, TSLA |
+| Row 2, Initial Stock Price | Row 2, $100 |
 
