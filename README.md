@@ -73,4 +73,4 @@ $P_{t+1}=P_t(1+R_t)$
 - Data Visualization
 - Python Programming
 - Numerical Simulation
-# Disclaimer: This project is intended for educational and analytical purposes only
+## Disclaimer: This project is intended for educational and analytical purposes only
