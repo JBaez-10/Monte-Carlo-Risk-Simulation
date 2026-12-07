@@ -21,3 +21,22 @@
 2. Daily Return Calculation
 ### Calculated daily percentage returns using:
 $R_t = \frac{P_t-P_{t-1}}{P_{t-1}}$
+### Where:
+- $P_t$ = Current day's closing price
+- $P_{t-1}$ = Previous day's closing price
+3. Statistical Parameter Estimation
+### Calculated the historical mean daily return and standard deviation to estimate the expected return and daily volatility
+4. Monte Carlo Simulation
+### Generated 10,000 independent stock price paths over 252 trading days.
+#### Simulation parameters:
+\begin{table}[ht]
+    \centering
+    \label{tab:two_col}
+    \begin{tabular}{|l|l|}
+        \hline
+        \textbf{Parameter} & \textbf{Value} \\ \hline
+        Row 1, Stock Ticker     & Row 1, TSLA     \\ \hline
+        Row 2, Initial Stock Price     & Row 2, $100     \\ \hline
+    \end{tabular}
+\end{table}
+
