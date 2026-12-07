@@ -20,4 +20,4 @@
 ### Retrieved one year of historical Tesla (TSLA) stock price data using the yfinance library.
 2. Daily Return Calculation
 ### Calculated daily percentage returns using:
-[R_t = \frac{P_t-P_{t-1}}{P_{t-1}}]
+$R_t = \frac{P_t-P_{t-1}}{P_{t-1}}$
