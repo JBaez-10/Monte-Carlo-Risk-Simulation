@@ -30,8 +30,46 @@ $R_t = \frac{P_t-P_{t-1}}{P_{t-1}}$
 ### Generated 10,000 independent stock price paths over 252 trading days.
 #### Simulation parameters:
 
-| Column 1 | Column 2 |
+| Parameter | Value |
 | :--- | :--- |
 | Row 1, Stock Ticker | Row 1, TSLA |
 | Row 2, Initial Stock Price | Row 2, $100 |
+| Row 2, Expected Daily Return | Row 2, 0.000945 |
+| Row 2, Daily Volatility | Row 2, 0.027648 |
+| Row 2, Simulation Paths | Row 2, 10,000 |
+| Row 2, Trading Days | Row 2, 252 |
 
+## Daily returns were randomly generated using a normal distribution:
+$R_t \sim N(\mu,\sigma)$
+## Stock prices were updated using:
+$P_{t+1}=P_t(1+R_t)$
+5. Risk Analysis
+## Evaluated the simulation ending stock prices using:
+- **Expected Ending Price**: Average of all simulated final stock prices.
+- **Standard Deviation**: Measures the dispersion of simulated ending prices.
+- **Probability of Loss**: Percentage of simulations ending below the initial $100 investment.
+- **5th Percentile Value at Risk (VaR)**: The 5th percentile simulated ending price, representing a downside threshold.
+## Results & Visualization
+### The simulation produces a visualization of 100 simulated stock price paths selected from the 10,000 generated paths. 
+### It also calculates the distribution of ending stock prices and provides statistical measures to evaluate potential downside risk.
+## How to Run
+1. Clone this repository:
+   ### git clone https://github.com/JBaez-10/Monte-Carlo-Risk-Simulation.git
+2. Navigate to the project directory:
+   ### cd Monte-Carlo-Risk-Simulation
+3. Install required libraries:
+   ### pip install numpy pandas matplotlib yfinance
+4. Open the Jupyter Notebook:
+   ### jupyter notebook MC_Risk_Sim.ipynb
+5. Run the notebook cells to execute the simulation
+
+## Project Skills Demonstrated
+- Monte Carlo Simulation
+- Quantitative Analysis
+- Statistical Modeling
+- Financial Risk Analysis
+- Historical Data Processing
+- Data Visualization
+- Python Programming
+- Numerical Simulation
+# Disclaimer: This project is intended for educational and analytical purposes only
