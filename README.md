@@ -32,12 +32,12 @@ $R_t = \frac{P_t-P_{t-1}}{P_{t-1}}$
 
 | Parameter | Value |
 | :--- | :--- |
-| Row 1, Stock Ticker | Row 1, TSLA |
-| Row 2, Initial Stock Price | Row 2, $100 |
-| Row 2, Expected Daily Return | Row 2, 0.000945 |
-| Row 2, Daily Volatility | Row 2, 0.027648 |
-| Row 2, Simulation Paths | Row 2, 10,000 |
-| Row 2, Trading Days | Row 2, 252 |
+| Stock Ticker | TSLA |
+| Initial Stock Price | $100 |
+| Expected Daily Return | 0.000945 |
+| Daily Volatility | 0.027648 |
+| Simulation Paths | 10,000 |
+| Trading Days | 252 |
 
 ## Daily returns were randomly generated using a normal distribution:
 $R_t \sim N(\mu,\sigma)$
